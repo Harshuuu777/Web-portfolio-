@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Your Name</title>
+  <meta name="description" content="Selected projects by Your Name, including a password strength analyzer and an accessible multi-page portfolio.">
+  <meta name="author" content="Your Name">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b5f5f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Your Name">
+  <meta property="og:description" content="Selected projects by Your Name, including a password strength analyzer and an accessible multi-page portfolio.">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Your Name, home page">Your Name</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <section aria-labelledby="projects-title">
+        <h1 id="projects-title">Projects</h1>
+        <p class="lead">A few things I have built recently.</p>
+        <div class="grid">
+          <article class="card" aria-labelledby="p1">
+            <h2 id="p1" style="margin-top:0;font-size:1.25rem">Password Strength Analyzer</h2>
+            <p>Checks length, complexity and uniqueness, estimates crack time, suggests stronger passwords and blocks reuse using salted PBKDF2 hashes.</p>
+            <ul class="tags" aria-label="Technologies used"><li>JavaScript</li><li>Web Crypto</li><li>Entropy</li></ul>
+            <p><a href="https://github.com/Harshuuu777/password-strength-analyzer">View Password Strength Analyzer on GitHub</a></p>
+          </article>
+          <article class="card" aria-labelledby="p2">
+            <h2 id="p2" style="margin-top:0;font-size:1.25rem">Accessible Portfolio Website</h2>
+            <p>This multi-page site: semantic landmarks, ARIA where needed, SEO meta tags and a keyboard friendly contact form.</p>
+            <ul class="tags" aria-label="Technologies used"><li>HTML5</li><li>CSS3</li><li>WCAG</li></ul>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap"><p>&copy; 2026 Your Name. Built with semantic HTML5 and WCAG in mind.</p></div>
+  </footer>
+</body>
+</html>

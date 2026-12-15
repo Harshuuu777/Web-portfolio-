@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Your Name</title>
+  <meta name="description" content="Learn about Your Name: skills, education and how accessibility and security shape the way I build websites.">
+  <meta name="author" content="Your Name">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b5f5f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About | Your Name">
+  <meta property="og:description" content="Learn about Your Name: skills, education and how accessibility and security shape the way I build websites.">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Your Name, home page">Your Name</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <article aria-labelledby="about-title">
+        <h1 id="about-title">About me</h1>
+        <p class="lead">I'm a student who enjoys turning ideas into simple, usable websites.</p>
+        <p>I care about pages that everyone can use, including people who navigate by keyboard or screen reader. Writing semantic HTML first makes styling and scripting much easier later.</p>
+        <section aria-labelledby="skills-title">
+          <h2 id="skills-title">Skills</h2>
+          <ul class="tags" aria-label="Skills list">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>ARIA</li><li>SEO basics</li><li>Git and GitHub</li>
+          </ul>
+        </section>
+        <section aria-labelledby="journey-title">
+          <h2 id="journey-title">Learning journey</h2>
+          <ol class="timeline">
+            <li><time datetime="2026-12">December 2026</time>: Built a password strength analyzer and this accessible portfolio during my internship.</li>
+            <li><time datetime="2026">2026</time>: Started learning web development and cybersecurity fundamentals.</li>
+          </ol>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap"><p>&copy; 2026 Your Name. Built with semantic HTML5 and WCAG in mind.</p></div>
+  </footer>
+</body>
+</html>
